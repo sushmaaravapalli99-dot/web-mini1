@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr Rvr Nri University - Events Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f1ea;
+            color: #1a1a1a;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #1b4332;
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 25px;
+            border: 3px solid #081c15;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            color: #d8f3dc;
+        }
+
+        /* Main Container */
+        main {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        /* Featured Event Banner (Ticket Style) */
+        .ticket-banner {
+            background-color: #ffb703;
+            border: 3px dashed #1a1a1a;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 6px 6px 0px #1a1a1a;
+        }
+
+        .ticket-banner h2 {
+            margin-top: 10px;
+            font-size: 24px;
+        }
+
+        .tag {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* Event Cards Grid */
+        .events-list {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        article {
+            background-color: #ffffff;
+            border: 2px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 20px;
+            flex: 1;
+            min-width: 260px;
+            box-shadow: 4px 4px 0px #1b4332;
+        }
+
+        article h3 {
+            margin-top: 10px;
+            color: #1b4332;
+        }
+
+        /* Schedule Table */
+        .schedule-box {
+            background-color: #ffffff;
+            border: 2px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #1a1a1a;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #d8f3dc;
+        }
+
+        /* Registration Form */
+        .register-box {
+            background-color: #d8f3dc;
+            border: 2px solid #1a1a1a;
+            border-radius: 12px;
+            padding: 25px;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+            border: 2px solid #1a1a1a;
+            border-radius: 8px;
+            font-size: 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #1b4332;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2d6a4f;
+        }
+
+        /* Pure CSS Confirmation Message */
+        .success-msg {
+            display: none;
+            background-color: #1b4332;
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 10px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        #success:target {
+            display: block;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DR RVR NRI UNIVERSITY</h1>
+        <p>Official Campus Events & Fest Management Portal</p>
+    </header>
+
+    <main>
+
+        <!-- Featured Event -->
+        <section class="ticket-banner">
+            <span class="tag">MEGA CULTURAL FEST</span>
+            <h2>"UTSAV 2026" — Annual Music, Dance & Art Carnival</h2>
+            <p>Celebrate talent, food stalls, DJ night, and inter-college competitions at Dr Rvr Nri University.</p>
+            <p><b>Date:</b> December 20, 2026 | <b>Venue:</b> University Open Grounds | <b>Entry:</b> Free for Students</p>
+        </section>
+
+        <!-- Other Campus Events -->
+        <h2>Other Upcoming Events</h2>
+        <section class="events-list">
+            <article>
+                <span class="tag">TECH</span>
+                <h3>RoboWar & Coding Arena</h3>
+                <p>Build autonomous bots or solve algorithmic puzzles in 3 hours.</p>
+                <p><b>Date:</b> Dec 24, 2026</p>
+            </article>
+
+            <article>
+                <span class="tag">SPORTS</span>
+                <h3>NRI Champions League</h3>
+                <p>Inter-branch Basketball, Badminton, and Volleyball tournaments.</p>
+                <p><b>Date:</b> Dec 28, 2026</p>
+            </article>
+
+            <article>
+                <span class="tag">WORKSHOP</span>
+                <h3>Startup & Pitch Day</h3>
+                <p>Present your business ideas to alumni entrepreneurs and win seed funding.</p>
+                <p><b>Date:</b> Jan 04, 2027</p>
+            </article>
+        </section>
+
+        <!-- Event Schedule Table -->
+        <section class="schedule-box">
+            <h2>Utsav 2026 Day Schedule</h2>
+            <table>
+                <tr>
+                    <th>Time</th>
+                    <th>Activity</th>
+                    <th>Location</th>
+                </tr>
+                <tr>
+                    <td>10:00 AM</td>
+                    <td>Inauguration & Flash Mob</td>
+                    <td>Main Gate Plaza</td>
+                </tr>
+                <tr>
+                    <td>02:00 PM</td>
+                    <td>Battle of Bands</td>
+                    <td>Open Air Theatre</td>
+                </tr>
+                <tr>
+                    <td>06:30 PM</td>
+                    <td>Celebrity Concert & DJ Night</td>
+                    <td>University Grounds</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Pure HTML Registration Form -->
+        <section class="register-box">
+            <h2>Quick Student Registration</h2>
+            <form action="#success">
+                <label>Student Name:</label>
+                <input type="text" name="student_name" placeholder="Enter your full name" required>
+
+                <label>Roll Number:</label>
+                <input type="text" name="roll_number" placeholder="Enter your roll number" required>
+
+                <label>Choose Event:</label>
+                <select name="event_name">
+                    <option>Utsav 2026 Cultural Fest</option>
+                    <option>RoboWar & Coding Arena</option>
+                    <option>NRI Champions League</option>
+                    <option>Startup & Pitch Day</option>
+                </select>
+
+                <button type="submit">Register Now</button>
+            </form>
+
+            <div id="success" class="success-msg">
+                ✅ Registration Submitted! Your student pass for Dr Rvr Nri University is confirmed.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Dr Rvr Nri University | Student Cultural & Sports Committee</p>
+    </footer>
+
+</body>
+</html>
